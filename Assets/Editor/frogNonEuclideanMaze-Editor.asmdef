@@ -1,0 +1,10 @@
+{
+  "name": "frogNonEuclideanMaze-Editor",
+  "references": [
+    "frogNonEuclideanMaze"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
